@@ -1,5 +1,4 @@
 import "./HeroBanner.css";
-import heroImg from "../assets/images/hero.jpg";
 import plantImg from "../assets/images/image1.png";
 import { AiFillStar } from "react-icons/ai";
 import { IoPlayCircleOutline } from "react-icons/io5";
