@@ -1,0 +1,138 @@
+.trendy-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.trendy-list {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  margin-top: 20px;
+}
+
+.trendy-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 60px;
+  min-height: 320px;
+  gap: 40px;
+}
+
+.trendy-card.image-left {
+  flex-direction: row;
+}
+
+.trendy-card.image-right {
+  flex-direction: row-reverse;
+}
+
+.trendy-image-part {
+  flex: 0 0 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 240px;
+}
+
+.trendy-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.3));
+}
+
+.trendy-text-part {
+  flex: 0 0 55%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.trendy-card-title {
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--text-h);
+  margin-bottom: 12px;
+}
+
+.trendy-card-desc {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+  margin-bottom: 20px;
+  max-width: 500px;
+}
+
+.trendy-card-price {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text-h);
+  margin-bottom: 24px;
+}
+
+.trendy-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.btn-explore {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: var(--text-h);
+  padding: 10px 32px;
+  font-size: 15px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+.btn-explore:hover {
+  background: var(--text-h);
+  color: #000;
+  border-color: var(--text-h);
+}
+
+.btn-cart-square {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: var(--text-h);
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  transition: all 0.3s ease;
+}
+
+.btn-cart-square:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: var(--text-h);
+}
+
+/* Responsiveness */
+@media (max-width: 992px) {
+  .trendy-card {
+    padding: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .trendy-card.image-left,
+  .trendy-card.image-right {
+    flex-direction: column !important;
+    text-align: center;
+    padding: 30px 20px;
+    gap: 30px;
+  }
+  .trendy-text-part {
+    flex: 1 1 100%;
+    align-items: center;
+  }
+  .trendy-image-part {
+    flex: 1 1 100%;
+    height: 180px;
+  }
+}
